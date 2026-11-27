@@ -1,0 +1,5 @@
+target/
+*.class
+*.json
+.env
+.vscode/

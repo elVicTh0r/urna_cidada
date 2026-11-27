@@ -72,12 +72,12 @@ A pasta `docs` contém a documentação acadêmica, a modelagem do sistema, o ma
 
 ## Autor
 
-**Gabriel Victor Muniz dos Santos Campos**
-**Tiago Aragão Barros**
-**Rafael dos Santos Nascimento **
-**Gustavo Gonçalves Carvalho**
-**Eduardo fontes dos Santos**
-**Jessy Kelly Ribeiro Bacelar**
+- **Gabriel Victor Muniz dos Santos Campos**
+- **Tiago Aragão Barros**
+- **Rafael dos Santos Nascimento**
+- **Gustavo Gonçalves Carvalho**
+- **Eduardo fontes dos Santos**
+- **Jessy Kelly Ribeiro Bacelar**
 
 
 - Instituição: UNIJORGE
